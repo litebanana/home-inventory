@@ -1,0 +1,81 @@
+name: home_inventory
+description: Smart Home Asset & Warranty Manager
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.1
+  
+  # HTTP & API
+  dio: ^5.4.0
+  
+  # Secure local storage
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.2.2
+  
+  # UI & design
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  lottie: ^3.0.0
+  fl_chart: ^0.66.2
+  
+  # Camera & images
+  image_picker: ^1.0.7
+  camera: ^0.10.5+9
+  
+  # QR code
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^3.5.6
+  
+  # File handling
+  file_picker: ^6.1.1
+  path_provider: ^2.1.2
+  open_file: ^3.3.2
+  
+  # Dates & formatting
+  intl: ^0.19.0
+  timeago: ^3.6.1
+  
+  # Notifications
+  flutter_local_notifications: ^16.3.2
+  
+  # Utils
+  uuid: ^4.3.3
+  url_launcher: ^6.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/lottie/
+  
+  fonts:
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay-Regular.ttf
+        - asset: assets/fonts/PlayfairDisplay-Bold.ttf
+          weight: 700
+    - family: DMSans
+      fonts:
+        - asset: assets/fonts/DMSans-Regular.ttf
+        - asset: assets/fonts/DMSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/DMSans-Bold.ttf
+          weight: 700
